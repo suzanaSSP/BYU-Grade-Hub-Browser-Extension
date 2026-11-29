@@ -5,7 +5,10 @@ const RENDER_TIMEOUT_MS = 10_000;
 
 // Scrapes the Course Grade Summary each time the user opens it (FR-36).
 export default defineContentScript({
-  matches: ['*://learningsuite.byu.edu/*/student/top/summary*'],
+  matches: [
+    '*://learningsuite.byu.edu/student/top/summary*',
+    '*://learningsuite.byu.edu/*/student/top/summary*',
+  ],
   async main() {
     const result = await scrapeWhenRendered(RENDER_TIMEOUT_MS);
     console.info('[BYU Grade Hub] Learning Suite scrape:', result);

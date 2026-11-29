@@ -107,14 +107,14 @@ A working "Hello World" extension that loads in Chrome with a blank popup.
 
 ### Tasks
 
-- [ ] **GPA header**: semester GPA and cumulative GPA, with a "projected" label when any projection is set
-- [ ] **Course rows**: name, platform badge, current grade (letter + %), credit hours input, projected grade dropdown (`—`, A … E)
-- [ ] Projected values styled distinctly (color + pencil icon)
-- [ ] **Reset projections** button
-- [ ] **Hide course** action, plus a "Show hidden courses" toggle
-- [ ] **Prior grades** inputs (grade points + GPA hours already completed, with a previous-GPA fallback), in a collapsible section
-- [ ] Footer: per-platform last sync time, "Sync Canvas Now", "Open Learning Suite"
-- [ ] Persist credit hours, projections, hidden courses, and prior GPA in `chrome.storage.local`, keyed by course ID so re-syncs don't wipe them
+- [✅ ] **GPA header**: semester GPA and cumulative GPA, with a "projected" label when any projection is set
+- [ ✅] **Course rows**: name, platform badge, current grade (letter + %), credit hours input, projected grade dropdown (`—`, A … E)
+- [✅ ] Projected values styled distinctly (color + pencil icon)
+- [✅ ] **Reset projections** button
+- [✅ ] **Hide course** action, plus a "Show hidden courses" toggle
+- [✅ ] **Prior grades** inputs (grade points + GPA hours already completed, with a previous-GPA fallback), in a collapsible section
+- [✅ ] Footer: per-platform last sync time, "Sync Canvas Now", "Open Learning Suite"
+- [✅ ] Persist credit hours, projections, hidden courses, and prior GPA in `chrome.storage.local`, keyed by course ID so re-syncs don't wipe them
 
 ### Success Criteria
 - Changing a projection or credit hours updates the GPA instantly

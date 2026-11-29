@@ -79,6 +79,12 @@ describe('scrapeGradeSummary', () => {
     });
   });
 
+  it('matches the desktop grid layout as well as the mobile layout', () => {
+    const html = summaryHtml.replace('mobileGridColsStyle', 'gridColsStyle');
+    const result = scrapeGradeSummary(parse(html));
+    expect(result.ok && result.courses).toHaveLength(4);
+  });
+
   it('fails when the grid is missing', () => {
     expect(scrapeGradeSummary(parse('<main><h1>Course Grade Summary</h1></main>'))).toEqual({
       ok: false,

@@ -4,8 +4,8 @@
 // change easily.
 
 export const LS_SELECTORS = {
-  /** The grade table: one header row, then one row per course. */
-  grid: '.mobileGridColsStyle',
+  /** The grade table: one header row, then one row per course (class depends on viewport width). */
+  grid: '.gridColsStyle, .mobileGridColsStyle',
   /** A row of the grid: name cell, current progress cell, total course progress cell. */
   row: '.contents',
   /** Only the header row has a term heading (e.g. "Fall 2026"). */

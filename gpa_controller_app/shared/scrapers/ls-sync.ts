@@ -2,6 +2,7 @@ import { learningSuiteCourses, learningSuiteSyncStatus } from '@/shared/storage'
 import type { LsScrapeResult } from './ls';
 
 export const LS_SCRAPED_MESSAGE = 'learning-suite:scraped';
+export const LS_GRADE_SUMMARY_URL = 'https://learningsuite.byu.edu/student/top/summary';
 
 /** Saves a scrape. A failed scrape keeps the old courses and flags them as possibly outdated. */
 export async function saveLearningSuiteScrape(result: LsScrapeResult): Promise<void> {

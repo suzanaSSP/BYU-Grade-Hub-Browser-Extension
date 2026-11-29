@@ -1,5 +1,5 @@
 import { storage } from '#imports';
-import type { Course, SyncStatus } from '@/shared/types';
+import type { Course, CourseSettings, PriorGpa, SyncStatus } from '@/shared/types';
 
 export const canvasCourses = storage.defineItem<Course[]>('local:courses:canvas', {
   fallback: [],
@@ -15,4 +15,15 @@ export const learningSuiteCourses = storage.defineItem<Course[]>('local:courses:
 
 export const learningSuiteSyncStatus = storage.defineItem<SyncStatus>('local:sync:learning-suite', {
   fallback: { lastSyncedAt: null, error: null },
+});
+
+export const courseSettings = storage.defineItem<Record<string, CourseSettings>>(
+  'local:courseSettings',
+  {
+    fallback: {},
+  }
+);
+
+export const priorGpa = storage.defineItem<PriorGpa | null>('local:priorGpa', {
+  fallback: null,
 });
